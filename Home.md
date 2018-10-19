@@ -5,7 +5,7 @@ Welcome to the ceng-407-408-Route-Finder wiki!
 * Software Requirements Specification **(SRS)**
 * Website
 * Software Design Document **(SDD)**
-* Project Work Plan
+* [Project Work Plan](https://drive.google.com/open?id=1lLYiQg107WXcwvicO_S5LimPWyYw2TvmrIUuv4M6ckA)
 * Project Report PDF
 * Project Presentation PDF
 * Test Plan
