@@ -6,15 +6,19 @@ Welcome to the ceng-407-408-Route-Finder wiki!
 * Website
 * Software Design Document **(SDD)**
 * [Project Work Plan](https://drive.google.com/open?id=1lLYiQg107WXcwvicO_S5LimPWyYw2TvmrIUuv4M6ckA)
-* Project Report PDF
+* Project Report PDF* 
 * Project Presentation PDF
 * Test Plan
 * Project Poster
 * Project Video
 
-
 ***
-
+#### **Team Members**
+* İrfan Doğan BACAKSIZ
+* Gizem TEZER
+* Ebru GÜNDÜZ
+* Ali Cem KOÇ
+***
 #### **Advisor**
 Roya CHOUPANI, Assist. Prof. Dr.
 #### **Co-Advisor**
