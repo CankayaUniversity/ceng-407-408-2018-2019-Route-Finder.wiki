@@ -14,6 +14,6 @@ Welcome to the ceng-407-408-Route-Finder wiki!
 
 
 **Advisor**
-Roya CHOUPANI, Assist. Prof. Dr.
+*Roya CHOUPANI, Assist. Prof. Dr.
 **Co-Advisor**
-Erdoğan DOĞDU, Prof. Dr.
+*Erdoğan DOĞDU, Prof. Dr.
