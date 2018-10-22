@@ -12,3 +12,8 @@ Welcome to the ceng-407-408-Route-Finder wiki!
 * Project Poster
 * Project Video
 
+
+# Advisor
+Roya CHOUPANI, Assist. Prof. Dr.
+# Co-Advisor
+Erdoğan DOĞDU, Prof. Dr.
