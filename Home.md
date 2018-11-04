@@ -1,7 +1,7 @@
 Welcome to the ceng-407-408-Route-Finder wiki!
 
 ## **This wiki page includes:**
-* Literature
+* Literature Review
 * Software Requirements Specification **(SRS)**
 * Website
 * Software Design Document **(SDD)**
