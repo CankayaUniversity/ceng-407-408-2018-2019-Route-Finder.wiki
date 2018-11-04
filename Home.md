@@ -20,6 +20,6 @@ Welcome to the ceng-407-408-Route-Finder wiki!
 * Ali Cem KOÇ
 ***
 #### **Advisor**
-Roya CHOUPANI, Assist. Prof. Dr.
+[ Dr. Instructor Roya CHOUPANI](http://www.cankaya.edu.tr/arama/cv_en/Dr.InstructorRoyaCHOUPANI.html)
 #### **Co-Advisor**
-Erdoğan DOĞDU, Prof. Dr.
+[Prof. Dr. Erdoğan DOĞDU](http://www.cankaya.edu.tr/arama/cv_en/Prof.Dr.Erdo%C4%9FanDO%C4%9EDU.html)
