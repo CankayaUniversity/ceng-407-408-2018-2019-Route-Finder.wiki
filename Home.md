@@ -2,7 +2,7 @@
 ![](https://d2v9y0dukr6mq2.cloudfront.net/video/thumbnail/HLnk4w4Yliz9r9ick/gps-map-navigation-with-route-and-arrow_h6v0k3eyl_thumbnail-full02.png)
 
 ## **This wiki page includes:**
-* Literature Review
+* [Literature Review](https://docs.google.com/document/d/1bJguu8xk6WkgPddl0ieEsI4oLAzaS5SqyDot6Wk1o5w/edit?usp=sharing)
 * Software Requirements Specification **(SRS)**
 * Website
 * Software Design Document **(SDD)**
