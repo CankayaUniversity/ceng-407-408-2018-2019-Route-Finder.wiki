@@ -1,5 +1,14 @@
 ## Welcome to the ceng-407-408-Route-Finder wiki!
 ![](https://d2v9y0dukr6mq2.cloudfront.net/video/thumbnail/HLnk4w4Yliz9r9ick/gps-map-navigation-with-route-and-arrow_h6v0k3eyl_thumbnail-full02.png)
+### Description:
+To use public transportation in daily trips, the route and timing information is necessary. Especially, when several transfers are necessary, the
+optimum scheduling become very complicated. The Route Finder application will get as input
+1. Starting location
+2. Destination
+3. Starting time of the trip
+and finds the best route to the destination. The proposed route will include the walking parts, type, schedule, and line number of the public
+transportations, and the waiting times between transfers from one vehicle to the other. In addition the application will provide the map for the
+segments which the user should walk, and the number of stops and travel time of each segment.
 
 ## **This wiki page includes:**
 * [Literature Review](https://drive.google.com/file/d/1oAoEeqRGDoR86t12uHXPSRYJS0Vs-YOh/view?usp=sharing)
