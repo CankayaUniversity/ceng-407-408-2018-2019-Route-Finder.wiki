@@ -11,7 +11,7 @@ transportations, and the waiting times between transfers from one vehicle to the
 segments which the user should walk, and the number of stops and travel time of each segment.
 
 ## **This wiki page includes:**
-* [Literature Review](https://drive.google.com/file/d/1oAoEeqRGDoR86t12uHXPSRYJS0Vs-YOh/view?usp=sharing)
+* [Literature Review PDF](https://drive.google.com/file/d/1oAoEeqRGDoR86t12uHXPSRYJS0Vs-YOh/view?usp=sharing)
 * Software Requirements Specification **(SRS)**
 * Website
 * Software Design Document **(SDD)**
