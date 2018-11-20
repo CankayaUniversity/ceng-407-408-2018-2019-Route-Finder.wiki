@@ -1,9 +1,17 @@
 # A Literature Review for Route Finder
 
 
-                                   İrfan Doğan BACAKSIZ, Ebru GÜNDÜZ, Ali Cem KOÇ, Nilay Gizem TEZER
-                                       Department of Computer Engineering, Cankaya University
-                                                         Nov 7, 2018
+İrfan Doğan BACAKSIZ
+
+Ebru GÜNDÜZ
+
+Ali Cem KOÇ
+ 
+Nilay Gizem TEZER
+
+Department of Computer Engineering, Cankaya University
+
+Nov 7, 2018
 
 ## Abstract
 
@@ -60,10 +68,8 @@ targets to visit [3].
 In this section we mention about algorithms commonly used in similar jobs.
 
 ![YFZi1.jpg](https://i.imgyukle.com/2018/11/20/YFZi1.jpg)
-```
-                                          Figure 1: Algorithms used in the articles reviewed
-```
-
+Figure 1: Algorithms used in the articles reviewed
+                                          
 1) Bellman-Ford Algorithm: Bellman-Ford Algorithm stands out for its simplicity and
 comprehensibleness. The Bellman-Ford algorithm solves the single-source problem in the
 general case, where edges can have negative weights and the graph is directed. If the graph is
@@ -140,9 +146,9 @@ dynamic programming way. [29]
 Pseudocode [21]:
 
 ![YFMyA.png](https://i.imgyukle.com/2018/11/20/YFMyA.png)
-```
-                                        Figure 2 : Floyd-Warshall Algorithm
-```
+
+Figure 2 : Floyd-Warshall Algorithm
+
 If we compare Floyd-Warshall and Dijkstra algorithms time complexity, Floyd-Warshall
 
 algorithm has a time complexity that can perform the Dijkstra algorithm n times (see figure 4).
@@ -211,9 +217,9 @@ vertices, then 2 will be processed again and it will become a non-terminating pr
 First Traversal of the following graph is 2, 0, 3, 1. (Figure 3)
 
 ![YFbtI.png](https://i.imgyukle.com/2018/11/20/YFbtI.png)
-```
-                                       Figure 3 : Breadth-First Search Traversal [30]
-```
+
+Figure 3 : Breadth-First Search Traversal [30]
+
 Pseudocode [14]:
 ```
 Starting from vertex v:
@@ -274,9 +280,9 @@ e) push q on the closed list
 end (while loop)
 ```
 ![YF6Rf.png](https://i.imgyukle.com/2018/11/20/YF6Rf.png)
-```
-                                      Figure 4 : Runtime Complexities of Algorithms
-```
+
+Figure 4 : Runtime Complexities of Algorithms
+
 If we sort the algorithms by time complexity in figure 4, A* algorithm has the highest
 performance in the shortest path finding algorithms. Topological Sort, Bellman and BFS
 algorithms follow these algorithms. Dijkstra algorithm is slower than these algorithms, but it is
