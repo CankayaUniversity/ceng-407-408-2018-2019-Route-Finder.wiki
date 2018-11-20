@@ -1,10 +1,10 @@
 # A Literature Review for Route Finder
 
-```
+
                                 İrfan Doğan BACAKSIZ, Ebru GÜNDÜZ, Ali Cem KOÇ, Nilay Gizem TEZER
                                    Department of Computer Engineering, Cankaya University
                                                           Nov 7, 2018
-```
+
 ## Abstract
 
 In recent years, with the development of smartphones, various applications have been developed
