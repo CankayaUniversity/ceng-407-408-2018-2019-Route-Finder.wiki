@@ -358,7 +358,6 @@ Practice, 24 (4), 45.
 https://www.geeksforgeeks.org
 
 
-```
 [9] Anonymous. Bellman Ford Algorithm. Programiz. Retrieved from https://www.programiz.com/dsa/
 [10] Chumbley A., Moore K., Yang J. Floyd-Warshall Algorithm. Brilliant. Retrieved from
 https://brilliant.org/wiki/
@@ -377,9 +376,9 @@ multiobjective network problem”, Methods in Operations Research 40, 255–258,
 [16] Chumbley A., Moore K., Khim J. Johnson's Algorithm. Brilliant. Retrieved from
 https://brilliant.org/wiki/
 [17] Anonymous (2015). Topological Sort. Algorithmist. Retrieved from
-http://www.algorithmist.com/index.php/
+[http://www.algorithmist.com/index.php/](http://www.algorithmist.com/index.php/)
 [18] Anonymous. University of Nottingham. Retrieved from
-http://www.cs.nott.ac.uk/~psznza/G5BADS04/graphs2.pdf
+[http://www.cs.nott.ac.uk/~psznza/G5BADS04/graphs2.pdf](http://www.cs.nott.ac.uk/~psznza/G5BADS04/graphs2.pdf)
 [19] Corley, H.W., & Moon, I.D., “Shortest paths in networks with vector weights”, Journal of
 Optimization Theory and Applications 46, 79–86, 1985.
 [20] Shaw, M., & Garlan, D. (1996). Software architecture (Vol. 101). Englewood Cliffs: Prentice Hall.
@@ -401,6 +400,6 @@ architectures. Cambridge University Press.
 [29] Richard N. Taylor, Nenad Medvidovic, and Eric M. Dashofy.Software Architecture: Foundations,
 Theory, and Practice.John Wiley & Sons, © 2010, 736 pages. ISBN-10: 0470167742. ISBN-13: 978-
 0470167748
-```
+
 
 
