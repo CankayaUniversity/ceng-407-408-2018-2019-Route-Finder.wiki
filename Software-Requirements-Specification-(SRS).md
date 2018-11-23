@@ -402,10 +402,5 @@ architectures. Cambridge University Press.
 Theory, and Practice.John Wiley & Sons, © 2010, 736 pages. ISBN-10: 0470167742. ISBN-13: 978-
 0470167748
 ```
-[
-
-```
-LİTERATÜRDEN REFERANSLAR EKLENECEK!!!
-```
 
 
