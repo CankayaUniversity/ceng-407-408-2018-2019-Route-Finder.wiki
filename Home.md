@@ -13,8 +13,8 @@ segments which the user should walk, and the number of stops and travel time of 
 ## **This wiki page includes:**
 * [Literature Review PDF](https://drive.google.com/file/d/1oAoEeqRGDoR86t12uHXPSRYJS0Vs-YOh/view?usp=sharing)
 * [Literature Review Markdown](https://github.com/CankayaUniversity/ceng-407-408-Route-Finder/wiki/Literature-Review)
-* Software Requirements Specification **(SRS)**
-* Software Requirements Specification **(SRS)**
+* Software Requirements Specification **(SRS)** **(PDF)**
+* Software Requirements Specification **(SRS)** **(Markdown)**
 * Website
 * Software Design Document **(SDD)**
 * [Project Work Plan](https://drive.google.com/open?id=1lLYiQg107WXcwvicO_S5LimPWyYw2TvmrIUuv4M6ckA)
