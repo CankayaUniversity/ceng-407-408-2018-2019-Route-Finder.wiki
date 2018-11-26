@@ -34,9 +34,9 @@ to reach the destination, and their average cost, the popular places to visit on
 route.
 
 ## 1.3 Glossary
+[![awE6q.png](https://i.imgyukle.com/2018/11/26/awE6q.png)](https://imgyukle.com/i/awE6q)
 
 Table 1
-
 
 ## 1.4 References
 
@@ -216,9 +216,9 @@ The User’s Goals are;
 Figure 1 presents a use case diagram for the subject route finder application. The system
 shows the operations that end users can perform.
 
-```
+[![awVCY.png](https://i.imgyukle.com/2018/11/26/awVCY.png)](https://imgyukle.com/i/awVCY)
+
 Figure 1 : Route Finder Use Case Diagram
-```
 
 ### 4.1.3.1 Brief Description of Use Case Diagram
 
@@ -249,9 +249,17 @@ the location information will be used by the application.
 
 Exceptions Location error due to cellular data or another external factor.
 
-```
+| Use Case        | Location Sharing Permission                                                                                             |
+|-----------------|-------------------------------------------------------------------------------------------------------------------------|
+| Primary Actor   | User                                                                                                                    |
+| Goal in Context | Sharing the current location into the system for route calculation.                                                     |
+| Preconditions   | None                                                                                                                    |
+| Trigger         | None                                                                                                                    |
+| Scenario        | If the user wants to use the application, he must accept that the location information will be used by the application. |
+| Exceptions      | Location error due to cellular data or another external factor.                                                         |
+
 Table 4.1.1 Location Sharing Permission Use Case Description
-```
+
 
 Use Case Enter Destination Location
 
@@ -267,9 +275,17 @@ Scenario The user enters the destination in the search bar.
 
 Exceptions Incorrect orientation if map information is out of date.
 
-```
+| Use Case        | Enter Destination Location                             |
+|-----------------|----------------------------------------------------------|
+| Primary Actor   | User                                                     |
+| Goal in Context | Locating / identifying places to visit                   |
+| Preconditions   | Acceptance of location information sharing.              |
+| Trigger         | None                                                     |
+| Scenario        | The user enters the destination in the search bar.       |
+| Exceptions      | Incorrect orientation if map information is out of date. |
+
 Table 4.1.2 Enter Destination Location Use Case Description
-```
+
 Use Case Create Route
 
 Primary Actor User
@@ -286,9 +302,16 @@ calculate the trip plan.
 
 Exceptions None
 
-```
+| Use Case        | Create Route                                                                                                                   |
+|-----------------|-----------------------------------------------------------------------------------------------------------------------------------------------|
+| Primary Actor   | User                                                                                                                                          |
+| Goal in Context | User acceptance of the route found by the application.                                                                                        |
+| Preconditions   | The destination should be selected.                                                                                                           |
+| Trigger         | Click “Create Route” Button                                                                                                                   |
+| Scenario        | If the user likes the route after selecting the destination, he can accept the route drawn with the create route and calculate the trip plan. |
+| Exceptions      | None                                                                                                                                          |
+
 Table 4.1.3 Create Route Use Case Description
-```
 
 Use Case Display Trip Plan
 
@@ -307,9 +330,17 @@ cost to pass to the destination location.
 
 Exceptions Missing or incomplete data from 3rd party applications.
 
-```
+| Use Case        | Display Trip Plan                                                                                                     |
+|-----------------|---------------------------------------------------------------------------------------------------------------------------------|
+| Primary Actor   | User                                                                                                                            |
+| Goal in Context | Display of accepted route information. This information: route, average cost, estimated time, and public transport information. |
+| Preconditions   | Click “Create Route” Button                                                                                                     |
+| Trigger         | Click “Create Route” Button                                                                                                     |
+| Scenario        | The user can easily see the information such as the time and cost to pass to the destination location.                          |
+| Exceptions      | Missing or incomplete data from 3rd party applications.                                                                         |
+
 Table 4.1.4 Display Trip Plan Use Case Description
-```
+
 Use Case Start the Trip
 
 Primary Actor User
@@ -327,13 +358,23 @@ needs.
 
 Exceptions Confirmation of an incorrect or out-of-date route.
 
-```
+| Use Case        | Start the Trip                                                                                                           |
+|-----------------|--------------------------------------------------------------------------------------------------------------------------|
+| Primary Actor   | User                                                                                                                     |
+| Goal in Context | After the trip plan is set, the trip start if the user click the “GO!” Button.                                           |
+| Preconditions   | Click “GO!” Button                                                                                                       |
+| Trigger         | Click “GO!” Button                                                                                                       |
+| Scenario        | The user starts his / her journey with the route he / she desires and gets in the way with all the information he needs. |
+| Exceptions      | Confirmation of an incorrect or out-of-date route.                                                                       |
+
 Table 4.1.5 Start the Trip Use Case Description
-```
+
 
 ## 4.2 State Chart Diagram
 
-### Route Finder System
+[![awni0.png](https://i.imgyukle.com/2018/11/26/awni0.png)](https://imgyukle.com/i/awni0)
+
+ Route Finder System
 
 ### 5. REFERENCES
 
