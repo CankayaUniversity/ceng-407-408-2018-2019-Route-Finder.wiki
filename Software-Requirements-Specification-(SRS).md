@@ -119,12 +119,12 @@ There is an internet connection is required to run this software.
 
 ## 3.2 Functional Requirements
 
-```
+
 ➔ the user should be able to search for the location they want to go to.
 ➔ user should be able to see the cost of going to the location.
 ➔ user should be able to see the cost of going to the location.
 ➔ the user should be able to view the entire trip plan.
-```
+
 ## 3.3 Software System Attributes
 
 ## 3.3.1 Performance
@@ -151,13 +151,13 @@ Because the system will be developed on IOS environment, it can work only on IOS
 
 ## 3.3.5 Usability
 
-```
+
 ➔ The application is battery friendly.
 ➔ It will be designed so that the users can use it very easily.
 ➔ It determines by public transport the best route between your current location and the
 location you want to go.
 ➔ The user can navigate to the location he / she wants to go.
-```
+
 ## 3.3.6 Scalability
 
 There is no user limitation at the same time. But in the free version of the application, total
