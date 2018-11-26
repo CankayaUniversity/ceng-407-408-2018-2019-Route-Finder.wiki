@@ -339,64 +339,89 @@ Table 4.1.5 Start the Trip Use Case Description
 
 [1] techopedia, «Mobile Application,» 16 11 2018. [Online]. Available:
 https://www.techopedia.com/definition/2953/mobile-application-mobile-app.
+
 [3] E. Ö. -. A. ER, «Software Requirements Specification,» 12 Mar 2018. [Online]. Available:
 https://github.com/CankayaUniversity/ceng- 407 - 408 - 2017 - 2018 - project-blood-vessel-
 segmentation/wiki/Software-Requirements-Specification. [Accessed: 2018 11 16].
+
 [4] S. W. H. T. W. S. w. Examples, «Software Requirements Specifications,» The Business of IT Blog, 18
 September 2017. [Online]. Available: https://www.bmc.com/blogs/software-requirements-specification-
 how-to-write-srs-with-examples/. [Accessed: 16 11 2018].
+
 [5] Demirkol, Ö. E., & DEMİRKOL, A. (2003). DIJKSTRA VE BELLMAN-FORD EN KISA YOL
 ALGORİTMALARININ KARŞILAŞTIRILMASI. Sakarya Üniversitesi Fen Bilimleri Enstitüsü
 Dergisi, 7(3), 55-62.
+
 [6] Flushing, E. F., Kudelski, M., Gambardella, L. M., & Di Caro, G. A. (2014, June). Spatial prediction
 of wireless links and its application to the path control of mobile robots. In Industrial Embedded Systems
 (SIES), 2014 9th IEEE International Symposium on (pp. 218-227). IEEE.
+
 [7] Casey, B., Bhaskar, A., Guo, H., & Chung, E. (2015). Design and implementation of an intermodal
 trip planner. Road & Transport Research: A Journal of Australian and New Zealand Research and
 Practice, 24 (4), 45.
+
 [8] VibhakarMohta. A Search Algorithm. GeeksforGeeks. Retrieved from
 https://www.geeksforgeeks.org
 
-
 [9] Anonymous. Bellman Ford Algorithm. Programiz. Retrieved from https://www.programiz.com/dsa/
+
 [10] Chumbley A., Moore K., Yang J. Floyd-Warshall Algorithm. Brilliant. Retrieved from
 https://brilliant.org/wiki/
+
 [11] Crainic, T. G., Ricciardi, N., & Storchi, G., “Advanced freight transportation systems for congested
 urban areas”, Transportation Research, Part C: Emerging Technologies, 12(2), 119-137, 2004.
+
 [12] Taniguchi, E., Thompson, R. G., Yamada, T., & Van Duin, R., “City Logistics. Network modelling
 and intelligent transport systems”, Amsterdam : Pergamon, 2001.
+
 [13] Crainic, T. G., Gendreau, M., & Potvin, J. Y., “Intelligent freight- transportation systems:
 Assessment and the contribution of operations research”, Transportation Research Part C: Emerging
 Technologies,
 17(6), 541-557, 2009.
+
 [14] Azevedo, J.A., & Martins, E.Q.V., “An algorithm for the multiobjective shortest path problem on
 acyclic networks”, Investigação Operacional, 11 (1), 52–69, 1991.
+
 [15] Clímaco, J.C.N., & Martins, E.Q.V., “On the determination of the nondominated paths in a
 multiobjective network problem”, Methods in Operations Research 40, 255–258, 1981.
+
 [16] Chumbley A., Moore K., Khim J. Johnson's Algorithm. Brilliant. Retrieved from
 https://brilliant.org/wiki/
+
 [17] Anonymous (2015). Topological Sort. Algorithmist. Retrieved from
 [http://www.algorithmist.com/index.php/](http://www.algorithmist.com/index.php/)
+
 [18] Anonymous. University of Nottingham. Retrieved from
 [http://www.cs.nott.ac.uk/~psznza/G5BADS04/graphs2.pdf](http://www.cs.nott.ac.uk/~psznza/G5BADS04/graphs2.pdf)
+
 [19] Corley, H.W., & Moon, I.D., “Shortest paths in networks with vector weights”, Journal of
 Optimization Theory and Applications 46, 79–86, 1985.
+
 [20] Shaw, M., & Garlan, D. (1996). Software architecture (Vol. 101). Englewood Cliffs: Prentice Hall.
+
 [21] Jacobson, I., & Ng, P. W. (2004). Aspect-oriented software development with use cases (addison-
 wesley object technology series). Addison-Wesley Professional.
+
 [22] Martin, R. C. (2002). Agile software development: principles, patterns, and practices. Prentice Hall.
+
 [23] Gomaa, H. (2001, July). Designing concurrent, distributed, and real-time applications with UML. In
 Proceedings of the 23rd international conference on software engineering (pp. 737-738). IEEE Computer
 Society.
+
 [24] Shaw, M., & Garlan, D. (1996). Software architecture (Vol. 101). Englewood Cliffs: Prentice Hall.
+
 [25] Leffingwell, D., & Widrig, D. (2000). Managing software requirements: a unified approach.
 Addison-Wesley Professional.
+
 [26] Constantine, L. L., & Lockwood, L. A. (1999). Software for use: a practical guide to the models and
 methods of usage-centered design. Pearson Education.
+
 [27] Fielding, R. T., & Taylor, R. N. (2000). Architectural styles and the design of network-based
 software architectures (Vol. 7). Irvine, USA: University of California, Irvine.
+
 [28] Gomaa, H. (2011). Software modeling and design: UML, use cases, patterns, and software
 architectures. Cambridge University Press.
+
 [29] Richard N. Taylor, Nenad Medvidovic, and Eric M. Dashofy.Software Architecture: Foundations,
 Theory, and Practice.John Wiley & Sons, © 2010, 736 pages. ISBN-10: 0470167742. ISBN-13: 978-
 0470167748
