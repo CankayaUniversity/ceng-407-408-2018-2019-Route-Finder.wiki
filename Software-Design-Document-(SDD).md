@@ -256,7 +256,7 @@ On this page, the user can see the plan she created on the map.
 ![1usyh.png](https://i.imgyukle.com/2019/01/05/1usyh.png)
 
 # REFERENCES
-
+```
 [1] Anonymous.Trafik. Retrieved from [http://www.trafik.gov.tr/SiteAssets/istatistik/Ekim18.pdf](http://www.trafik.gov.tr/SiteAssets/istatistik/Ekim18.pdf)
 [2] Richard N. Taylor, Nenad Medvidovic, and Eric M. Dashofy.Software Architecture: Foundations, Theory,
 and Practice.John Wiley & Sons, © 2010, 736 pages. ISBN-10: 0470167742. ISBN-13: 978- 0470167748
@@ -271,5 +271,5 @@ Proceedings of the 23rd international conference on software engineering (pp. 73
 Society.
 [7] Jacobson, I., & Ng, P. W. (2004). Aspect-oriented software development with use cases (addison-wesley
 object technology series). Addison-Wesley Professional.
-
+```
 
