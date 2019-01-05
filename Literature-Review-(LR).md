@@ -5,6 +5,23 @@
 Department of Computer Engineering, Cankaya University
 Nov 7, 2018
 ```
+# Table of contents
+* I. [Abstract](#Abstract)
+* II. [Introduction](#Introduction)
+* III. [What is Public Transportation?](#WhatisPublicTransportation)
+* IV. [Why Should We Use a Public Transportation?](#WhyShouldWeUseaPublicTransportation)
+* V. [Mobility As A Service (MaaS)](#MobilityAsAService(MaaS))
+    * V.I. [Examples of Mobility As A Service](#ExamplesofMobilityAsAService)
+* VI. [Finding Best Path](#FindingBestPath)
+    * VI.I. [Bellman-Ford Algorithm](#Bellman-FordAlgorithm)
+    * VI.II. [Dijkstra's Algorithm](#Dijkstra'sAlgorithm)
+    * VI.III. [Floyd-Warshall Algorithm](#Floyd-WarshallAlgorithm)
+    * VI.IV. [Johnson's Algorithm](#Johnson'sAlgorithm)
+    * VI.IV. [Topological Sort](#TopologicalSort)
+    * VI.IV. [Breadth-First Search Algorithm](#Breadth-FirstSearch)
+    * VI.IV. [A* Algorithm](#A*Algorithm)
+* VII. [Conclusion](#Conclusion)
+* VIII. [References](#References)
 ## Abstract
 
 In recent years, with the development of smartphones, various applications have been developed
@@ -41,9 +58,8 @@ the use of public transport more conscious and more effective. The Route Finder 
 users travel through public transport. This will enable to users of the application to display
 instant location information, voyage information, route information, the most popular places on
 their route, and average fare information.
-
+<a name="WhatisPublicTransportation"></a>
 ## What is Public Transportation?
-
 
 Leading agencies and experts in the field define public transportation systems today by their
 basic forms, operation, and design [96]. However, some of these definitions hint at how we
@@ -63,6 +79,7 @@ persons to share a common vehicle while traveling” [99].
 If we to summarize public transport in line with these definitions; public transport is a form of
 transportation shared by multiple users.
 
+<a name="WhyShouldWeUseaPublicTransportation"></a>
 ## Why Should We Use a Public Transportation?
 
 It is possible to show the answer of this title with a single image. A figure 1 that has circulated
@@ -75,7 +92,7 @@ in difficult weather conditions (etc. snow or rain). When we compare bus and oth
 transportation types (bike and car), we can see that all kinds of buses are advantageous.
 
 ![1xMJn.jpg](https://i.imgyukle.com/2019/01/05/1xMJn.jpg)
-
+<a name="MobilityAsAService(MaaS)"></a>
 ## Mobility As A Service (MaaS)
 
 
@@ -129,8 +146,8 @@ The system recommends the optimum travel plan according to the preferences chose
 planning the trip. The system is also integrated with service providers. The generated travel plan
 includes information about the vehicle to be used, average cost, and estimated travel time.
 
-## Examples of Mobility As A Service
-
+<a name="ExamplesofMobilityAsAService"></a>
+### Examples of Mobility As A Service
 
 In this section, we will describe similar applications to the application we will develop.
 
@@ -191,7 +208,7 @@ In addition, the application creates a route plan for the user by obtaining the 
 on which time and date you will use. It shows the user the average fare to be spent on the
 journey and the details of how much he would pay to the public transport vehicle. The
 application we will sample ourselves while developing our application is 9292.nl.
-
+<a name="FindingBestPath"></a>
 ## Finding Best Path
 
 In this section we mention about algorithms commonly used in similar jobs.
@@ -208,7 +225,7 @@ intermodal optimal tour (from origin to origin) in a time-dependent transport ne
 traveler with a number of targets to visit [3].
 
 ![1x8uy.jpg](https://i.imgyukle.com/2019/01/05/1x8uy.jpg)
-
+<a name="Bellman-FordAlgorithm"></a>
 ### 1) Bellman-Ford Algorithm:
  
 Bellman-Ford Algorithm stands out for its simplicity and
@@ -239,7 +256,8 @@ If distance[U] + edge_weight(U, V) < distance[V}
 Error: Negative Cycle Exists
 return distance[], previous[]
 ```
-### 2) Dijkstra's algorithm: 
+<a name="Dijkstra'sAlgorithm"></a>
+### 2) Dijkstra's Algorithm: 
 This algorithm delivers the shortest path from a given node i to a single
 destination node or all other nodes within a graph with nonnegative edge path costs [21].
 
@@ -275,7 +293,7 @@ distance[V] <- tempDistance
 previous[V] <- U
 return distance[], previous[]
 ```
-
+<a name="Floyd-WarshallAlgorithm"></a>
 ### 3) Floyd-Warshall Algorithm: 
 
 The Floyd-Warshall algorithm solves the all-pairs shortest path
@@ -293,7 +311,7 @@ Pseudocode [21]:
 If we compare Floyd-Warshall and Dijkstra algorithms time complexity, Floyd-Warshall
 algorithm has a time complexity that can perform the Dijkstra algorithm n times. However,
 Floyd is usually faster than executing Dijkstra’s algorithm for each node [21].
-
+<a name="Johnson'sAlgorithm"></a>
 ### 4) Johnson's Algorithm: 
 
 While Floyd-Warshall works well for dense graphs (meaning many
@@ -328,7 +346,7 @@ for each vertex v in G.V:
 D_(u, v) = distance`(u, v) + h(v) - h(u)
 return D
 ```
-
+<a name="TopologicalSort"></a>
 ### 5) Topological Sort [29]: 
 For graphs that are directed acyclic graphs (DAGs), a very useful tool
 emerges for finding shortest paths. By performing a topological sort on the vertices in the graph,
@@ -347,7 +365,7 @@ select some vertex v with indegree(v) equal to 0
 add v to our topological sort
 remove v and all edges leading from it
 ```
-
+<a name="Breadth-FirstSearch"></a>
 ### 6) Breadth-First Search Algorithm (BFS) [30]: 
 Breadth-First Traversal (or Search) for a graphis a similar to Breadth First Algorithm of a tree. The only catch here is, unlike trees, graphs maycontain cycles, so we may come to the same node again. To avoid processing a node more thanonce, we use a Boolean visited array. For simplicity, it is assumed that all vertices are reachable
 from the starting vertex.
@@ -369,6 +387,7 @@ remove the head u of Q
 mark and enqueue all (unvisited)
 neighbours of u
 ```
+<a name="A*Algorithm"></a>
 ### 7) A* Algorithm:
 
 A* algorithm is developed by Hart, Nilsson and Raphael in 1968 [18].
@@ -426,7 +445,7 @@ performance in the shortest path finding algorithms. Topological Sort, Bellman a
 algorithms follow these algorithms. Dijkstra algorithm is slower than these algorithms, but it is
 faster than Johnson algorithm. The algorithm with the greatest time complexity is the Floyd
 algorithm and hence this is the slowest algorithm.
-
+<a name="Conclusion"></a>
 ## Conclusion
 
 In this CENG407 project, we talked about the mobile excursion utility that aims to find the best
@@ -442,7 +461,7 @@ travel experience by showing the user the important places to travel around whil
 which helps the user not to miss out on attractions such as parks, museums, banks or historic
 sites. In general, the mobile trip planner can help travelers to design their travel routes in the best
 way before the trip begins.
-
+<a name="References"></a>
 ## References
 ```
 [1] Demirkol, Ö. E., & DEMİRKOL, A. (2003). DIJKSTRA VE BELLMAN-FORD EN KISA YOL
