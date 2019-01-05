@@ -33,25 +33,7 @@ suggestions will be made by using CreateML.
 
 ## 1.3 GLOSSARY
 
-```
-Term Definition
-```
-```
-SDD Software Design Description
-```
-```
-Stakeholder People with any interest in project’s outcome
-```
-```
-A* A* Search algorithm is one of the best and popular technique
-used in path-finding and graph traversals.
-```
-```
-Mobile application A mobile application, most commonly referred to as an app,
-is a type of application software designed to run on a mobile
-device, such as a smartphone or tablet computer.
-Table 1 : Glossary of SDD
-```
+![1uO2x.png](https://i.imgyukle.com/2019/01/05/1uO2x.png)
 
 ## 1.4. REFERENCES
 
@@ -101,35 +83,28 @@ The target platform will be Mac OS X and development environment will be Xcode.
 
 ### 2.3.1.1 Class Diagram
 
-```
-Figure 1 : Class Diagram of Route Finder System
-```
-```
+![1uNNv.png](https://i.imgyukle.com/2019/01/05/1uNNv.png)
+
 Figure 1 displays classes used in this system. In Create Plan class, the plan retrieves the
 necessary information from the user to create. Route System master class here, is responsible
 of all main operations. In this class, with the information gathered from the Create Plan class,
 the location is checked on the map in order to create the route and to check the accuracy of
 the collected information. In the GUI class, a plan is created from the generated routes.
-```
+
 ## 2.3.2 Architecture Design of Route Finder System
 
 ### 2.3.2.1 Create Plan
 
-```
 Summary: This system is used by participant. The participant can select his/her location,
 determine the target position, select the time to start the journey, select the travel types.
-```
-```
+
 Actor: User
-```
-```
+
 Precondition: The user must be connected to the Internet and keep the location settings
 open.
-```
 
-```
 Basic Sequence:
-```
+
 1. The user selects his/her own location to begin the journey or sharing the current
     location into the system.
 2. The user selects the desired destination location.
@@ -137,53 +112,43 @@ Basic Sequence:
 4. The user can select when to start travel.
 5. The user can start to create his/her plan by selecting the create plan button.
 
-```
 Exception:
 ● Location error due to cellular data or another external factor.
 ● Incorrect orientation if map information is out of date.
-```
-```
+
 Post Conditions: User must fill start and destination location information, travel type
 information and start time information.
-```
-```
+
 Priority: High
-```
+
 ### 2.3.2.2 Plan Menu
 
-```
+
 Summary: This system is used by participant. The participant can see the details of the plan
 that he/she selected on the previous page on this page.
-```
-```
+
 Actor: User
-```
-```
+
 Precondition: The user must enter the information requested on the previous page correctly.
 In other words, click “Create Route” button.
-```
-```
+
 Basic Sequence:
-```
+
 1. The user can select one of the alternative departure time.
 2. The user sees the details about the plan that he has chosen.
 3. The user can see his / her own plan on the map.
 
-```
 Post Condition: None
-```
-```
+
 Exception: Confirmation of an incorrect or out-of-date route
-```
-```
+
 Priority: Medium
-```
+
 
 ## 2.3.3 Project Plan
 
-```
-Table 2 : Gantt Chart of Work Plan
-```
+![1ugmy.png](https://i.imgyukle.com/2019/01/05/1ugmy.png)
+
 Descriptions for the work packages and their assignees are presented in Table 2. We decided
 that we can obtain best results if we distribute the workload evenly.
 
@@ -208,9 +173,8 @@ that we can obtain best results if we distribute the workload evenly.
 
 ## 3.1. Project Components
 
-```
-Figure 2 : Block Diagram of System Components
-```
+![1uj76.png](https://i.imgyukle.com/2019/01/05/1uj76.png)
+
 ## 3.1.1. Brief Description of Figure 2
 
 The components of the Route Finder project are shown in the figure 2. All designed systems
@@ -257,47 +221,39 @@ time to start travel. The user can create the plan by pressing the “Create Pla
 entering the required information. After this button is pressed, the plan page is displayed to
 the user (Figure 4 ).
 
+![1ucIp.png](https://i.imgyukle.com/2019/01/05/1ucIp.png)
 
-```
-Figure 3 : Main Page Layout
-```
 ### 3.2.1.2 Plan Page Layout
 
 In this page, the user sees alternative times to selected departure time on the main page. In
 addition to this, the user can select any of the alternative routes on this page.
 
+![1uBin.png](https://i.imgyukle.com/2019/01/05/1uBin.png)
 
-```
-Figure 4 : Plan Page Layout
-```
 ### 3.2.1.3 Trip Plan Page Layout
 
 The Trip Plan page is the page shown after the user created the plan on the main page and
 plan page. In the other words, it is the page showing the details of the plan the user created.
 These details indicate;
 
-```
+
 ● The departure time at which the user will take the bus.
 ● The station at which the user should take the bus/subway/train
 ● The average time to arrive at the destination
 ● The name of the station that should land
 ● The plan of the route along the journey
 ● The average fare that you will spend on your journey.
-```
+
 After checking all the details, the user clicks on the “MAP” button and the user sees route on
 the map (Figure 6 ).
 
+![1uh4M.png](https://i.imgyukle.com/2019/01/05/1uh4M.png)
 
-```
-Figure 5 : Trip Plan Page Layout
-```
 ### 3.2.1.4 Map Page Layout
 
 On this page, the user can see the plan she created on the map.
 
-```
-Figure 6 : Map Page Layout
-```
+![1usyh.png](https://i.imgyukle.com/2019/01/05/1usyh.png)
 
 # REFERENCES
 
