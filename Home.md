@@ -11,7 +11,7 @@ transportations, and the waiting times between transfers from one vehicle to the
 segments which the user should walk, and the number of stops and travel time of each segment.
 
 ## **This wiki page includes:**
-* [Literature Review **(LR)**](https://github.com/CankayaUniversity/ceng-407-408-Route-Finder/wiki/Literature-Review)
+* [Literature Review **(LR)**](https://github.com/CankayaUniversity/ceng-407-408-Route-Finder/wiki/Literature-Review-(LR))
 * [Software Requirements Specification **(SRS)**](https://github.com/CankayaUniversity/ceng-407-408-Route-Finder/wiki/Software-Requirements-Specification-(SRS))
 * [Website](https://noworn3wer.github.io/rf.github.io/)
 * [Software Design Document **(SDD)**](https://github.com/CankayaUniversity/ceng-407-408-Route-Finder/wiki/Software-Design-Document-(SDD))
