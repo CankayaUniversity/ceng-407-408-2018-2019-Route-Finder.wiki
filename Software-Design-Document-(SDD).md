@@ -3,7 +3,7 @@
 ```
 İrfan Doğan BACAKSIZ, Ebru GÜNDÜZ, Ali Cem KOÇ, Nilay Gizem TEZER
 Department of Computer Engineering, Cankaya University
-Dec 14 , 201 8
+Dec 14 , 2018
 ```
 # 1.INTRODUCTION
 
@@ -33,7 +33,7 @@ suggestions will be made by using CreateML.
 
 ## 1.3 GLOSSARY
 
-![1uO2x.png](https://i.imgyukle.com/2019/01/05/1uO2x.png)
+![KP2Re.jpg](https://i.imgyukle.com/2019/01/11/KP2Re.jpg)
 
 ## 1.4. REFERENCES
 
@@ -81,19 +81,59 @@ The target platform will be Mac OS X and development environment will be Xcode.
 
 ### 2.3.1 Simulation Design Approach
 
-### 2.3.1.1 Class Diagram
+### 2.3.1.1 Sequence Diagram
 
-![1uNNv.png](https://i.imgyukle.com/2019/01/05/1uNNv.png)
+![KPlm0.jpg](https://i.imgyukle.com/2019/01/11/KPlm0.jpg)
 
-Figure 1 displays classes used in this system. In Create Plan class, the plan retrieves the
-necessary information from the user to create. Route System master class here, is responsible
-of all main operations. In this class, with the information gathered from the Create Plan class,
-the location is checked on the map in order to create the route and to check the accuracy of
-the collected information. In the GUI class, a plan is created from the generated routes.
+Figure 1 displays sequence diagram. The user enters the location information he wants to
+use. It will create the route list via Routeid by selecting the type of travel type and departure
+time and clicking on the create button. After the created plan, all routes will be listed to the
+user in the interface section. Once the user selects the route he wants to use, the time and
+cost between routes are calculated again. The information returned is displayed to the user.
+
+
+### 2.3.1.2. Database Diagram
+
+![KPKtR.jpg](https://i.imgyukle.com/2019/01/11/KPKtR.jpg)
+
+As stated in the Figure 2 , there are related tables. The relationships between them are
+provided according to the choices made. In our system, the Route, PopularPlace and Stop
+cluster and document tables are linked together. Once the user has entered the location
+information of the start and destination, this information is kept in the Route table. The Route
+table is linked to the Stop table. Bus stop information is kept in this table. The Stop table is
+related with the PopularPlace table. The PopularPlace table holds the data of popular
+places. Based on this data from the database, system creates the most appropriate route
+between the user's starting position and the destination he wants to go to and provides the
+popular places on the route to the user.
+
+
+### 2.3.1.3. Entity Relationship (ER) Model
+
+![KPUON.jpg](https://i.imgyukle.com/2019/01/11/KPUON.jpg)
+
+In the Figure 3 , we showed the Route Finder Entity Relationship Diagram. The ER Diagram
+shows Tables, Attributes, Relationships between tables. The Stop table has a recursive
+relation. The Stop and Route has Travel relationship. This relationship takes datas from
+Stop and Route, after that this relationship creates Travel plan. The Stop and Popular Places
+table has Proposal relationship. This relationship takes datas from Stop and Popular Places
+tables and shows the popular places on the route.
+
+
+### 2.3.1.4. Activity Diagram
+
+![KP1ic.jpg](https://i.imgyukle.com/2019/01/11/KP1ic.jpg)
+
+The Figure 4 , shows that how the scenario generation works as an activity diagram. When
+the user open to the application, She/he sees the main page of the application. If the user
+inputs current/start location, destination location, travel type and departure time user can use
+"Create Plan" button. After that the system opens the plan page and user will select
+alternative departure time. After this step system will open the Route Plan Page if the user
+select "Map" button he/she can see travel map.
 
 ## 2.3.2 Architecture Design of Route Finder System
 
 ### 2.3.2.1 Create Plan
+
 
 Summary: This system is used by participant. The participant can select his/her location,
 determine the target position, select the time to start the journey, select the travel types.
@@ -111,6 +151,7 @@ Basic Sequence:
 3. The user can choose the type of travel he wishes to travel on.
 4. The user can select when to start travel.
 5. The user can start to create his/her plan by selecting the create plan button.
+
 
 Exception:
 ● Location error due to cellular data or another external factor.
@@ -138,6 +179,7 @@ Basic Sequence:
 2. The user sees the details about the plan that he has chosen.
 3. The user can see his / her own plan on the map.
 
+
 Post Condition: None
 
 Exception: Confirmation of an incorrect or out-of-date route
@@ -147,7 +189,7 @@ Priority: Medium
 
 ## 2.3.3 Project Plan
 
-![1ugmy.png](https://i.imgyukle.com/2019/01/05/1ugmy.png)
+![KPwdn.jpg](https://i.imgyukle.com/2019/01/11/KPwdn.jpg)
 
 Descriptions for the work packages and their assignees are presented in Table 2. We decided
 that we can obtain best results if we distribute the workload evenly.
@@ -169,11 +211,12 @@ that we can obtain best results if we distribute the workload evenly.
 | Dataset                                        | Research about popular places.  The names, google ratings, addresses  and phone numbers of these  places are written to  the excel file according  to the type of places. | Team        |
 | Learning Swift Programming Language            | Researching and learning  the Swift programming language.                                                                                                                 | Team        |
 
+
 # 3. USE CASE REALIZATION
 
 ## 3.1. Project Components
 
-![1uj76.png](https://i.imgyukle.com/2019/01/05/1uj76.png)
+![KPWUP.jpg](https://i.imgyukle.com/2019/01/11/KPWUP.jpg)
 
 ## 3.1.1. Brief Description of Figure 2
 
@@ -214,21 +257,22 @@ In this section of the document, layout of the pages are presented in below figu
 ### 3.2.1.1 Main Page Layout
 
 The main page is the interface that the user of the software will see when opening the
-application (Figure 3 ). On the main page, the user is asked to enter the location information
+application (Figure 6 ). On the main page, the user is asked to enter the location information
 and the location information of the destination that user wants to go to. Then the user is
 expected to choose the travel type. Finally, on this page, the user is expected to select the
 time to start travel. The user can create the plan by pressing the “Create Plan” button after
 entering the required information. After this button is pressed, the plan page is displayed to
-the user (Figure 4 ).
+the user (Figure 7 ).
 
-![1ucIp.png](https://i.imgyukle.com/2019/01/05/1ucIp.png)
+![KP8TY.jpg](https://i.imgyukle.com/2019/01/11/KP8TY.jpg)
 
 ### 3.2.1.2 Plan Page Layout
 
 In this page, the user sees alternative times to selected departure time on the main page. In
 addition to this, the user can select any of the alternative routes on this page.
 
-![1uBin.png](https://i.imgyukle.com/2019/01/05/1uBin.png)
+
+![KPZi6.jpg](https://i.imgyukle.com/2019/01/11/KPZi6.jpg)
 
 ### 3.2.1.3 Trip Plan Page Layout
 
@@ -237,23 +281,23 @@ plan page. In the other words, it is the page showing the details of the plan th
 These details indicate;
 
 
-● The departure time at which the user will take the bus.
-● The station at which the user should take the bus/subway/train
-● The average time to arrive at the destination
-● The name of the station that should land
-● The plan of the route along the journey
-● The average fare that you will spend on your journey.
+* The departure time at which the user will take the bus.
+* The station at which the user should take the bus/subway/train
+* The average time to arrive at the destination
+* The name of the station that should land
+* The plan of the route along the journey
+* The average fare that you will spend on your journey.
 
 After checking all the details, the user clicks on the “MAP” button and the user sees route on
-the map (Figure 6 ).
+the map (Figure 9 ).
 
-![1uh4M.png](https://i.imgyukle.com/2019/01/05/1uh4M.png)
+![KPt6v.jpg](https://i.imgyukle.com/2019/01/11/KPt6v.jpg)
 
 ### 3.2.1.4 Map Page Layout
 
 On this page, the user can see the plan she created on the map.
 
-![1usyh.png](https://i.imgyukle.com/2019/01/05/1usyh.png)
+![KPMCx.jpg](https://i.imgyukle.com/2019/01/11/KPMCx.jpg)
 
 # REFERENCES
 ```
@@ -272,4 +316,3 @@ Society.
 [7] Jacobson, I., & Ng, P. W. (2004). Aspect-oriented software development with use cases (addison-wesley
 object technology series). Addison-Wesley Professional.
 ```
-
