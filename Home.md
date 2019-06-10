@@ -16,7 +16,8 @@ segments which the user should walk, and the number of stops and travel time of 
 * [Website](https://noworn3wer.github.io/rf.github.io/)
 * [Software Design Document **(SDD)**](https://github.com/CankayaUniversity/ceng-407-408-Route-Finder/wiki/Software-Design-Document-(SDD))
 * [Project Work Plan **(PWP)**](https://drive.google.com/open?id=1lLYiQg107WXcwvicO_S5LimPWyYw2TvmrIUuv4M6ckA)
-* [Project Report PDF **(PR)**](https://drive.google.com/file/d/1n7cn_cAoEtIc9uupHfLpyO0S68XHSvKV/view?usp=sharing)
+* [Project Report 407 PDF **(PR)**](https://drive.google.com/file/d/1n7cn_cAoEtIc9uupHfLpyO0S68XHSvKV/view?usp=sharing)
+* [Project Report 408 PDF **(PR)**](https://drive.google.com/file/d/11fke_aUDQmWgO20JCy5hl_nbwTvKnXjV/view?usp=sharing)
 * Test Plan
 * [Project Poster PDF **(PP)**](https://drive.google.com/file/d/1FdGBMpE1pJErU1aR7kyAcL_KoxOOHqYX/view?usp=sharing)
 * Project Video
