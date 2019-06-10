@@ -18,7 +18,7 @@ segments which the user should walk, and the number of stops and travel time of 
 * [Project Work Plan **(PWP)**](https://drive.google.com/open?id=1lLYiQg107WXcwvicO_S5LimPWyYw2TvmrIUuv4M6ckA)
 * [Project Report PDF **(PR)**](https://drive.google.com/file/d/1n7cn_cAoEtIc9uupHfLpyO0S68XHSvKV/view?usp=sharing)
 * Test Plan
-* Project Poster
+* [Project Poster PDF **(PP)**](https://drive.google.com/file/d/1FdGBMpE1pJErU1aR7kyAcL_KoxOOHqYX/view?usp=sharing)
 * Project Video
 
 ***
